@@ -1,7 +1,7 @@
 {
   "username": "Abdellahelb",
-  "fetched_at": "2026-12-16T17:13:49Z",
-  "total": 133,
+  "fetched_at": "2026-12-17T13:02:36Z",
+  "total": 134,
   "days": [
     {
       "date": "2025-12-14",
@@ -1840,12 +1840,17 @@
     },
     {
       "date": "2026-12-16",
-      "count": 1,
-      "level": 2
+      "count": 2,
+      "level": 4
+    },
+    {
+      "date": "2026-12-17",
+      "count": 0,
+      "level": 0
     }
   ],
   "stats": {
-    "current_streak": 2,
+    "current_streak": 0,
     "longest_streak": 112,
     "best_day": {
       "date": "2026-08-11",
@@ -1865,7 +1870,7 @@
       "2026-09": 30,
       "2026-10": 31,
       "2026-11": 30,
-      "2026-12": 13
+      "2026-12": 14
     }
   }
 }
